@@ -1,2 +1,32 @@
-# entra-id-lab
-Microsoft Azure Entra ID Lab
+# Microsoft Entra ID Lab
+
+Hands-on identity and access management lab using a Microsoft Entra ID Free tenant, as the cloud follow-on to my Active Directory lab.
+
+**Status:** In progress
+
+## Lab environment
+| Component | Configuration |
+|---|---|
+| Identity provider | Microsoft Entra ID (Free license) |
+| Admin portal | entra.microsoft.com |
+| Tenant | Default Directory (lab tenant) |
+| Users | Lab users with made-up names only |
+
+## Plan and progress
+- [x] Created the Azure free account and the Entra ID tenant
+- [ ] Secured the admin account with MFA
+- [ ] Created security groups (Finance, IT)
+- [ ] Created users and added them to groups
+- [ ] Assigned an enterprise app to a group
+- [ ] Tested sign-in as a lab user
+- [ ] Practised helpdesk tasks: password reset, new hire, role change, leaver
+- [ ] Reviewed the sign-in logs
+
+## Troubleshooting log
+
+
+## What I learned
+
+
+## Screenshots
+See the `screenshots/` folder.
