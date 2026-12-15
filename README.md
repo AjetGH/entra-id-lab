@@ -14,7 +14,7 @@ Hands-on identity and access management lab using a Microsoft Entra ID Free tena
 
 ## Plan and progress
 - [x] Created the Azure free account and the Entra ID tenant
-- [ ] Secured the admin account with MFA
+- [x] Secured the admin account with MFA
 - [ ] Created security groups (Finance, IT)
 - [ ] Created users and added them to groups
 - [ ] Assigned an enterprise app to a group
