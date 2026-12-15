@@ -26,9 +26,6 @@ Hands-on identity and access management lab using a Microsoft Entra ID Free tena
 | Problem | Cause | Fix |
 |---|---|---|
 | Couldn't register MFA at the security info page ("user does not exist in tenant") | I had signed up with a personal account, which owns the subscription but isn't a user inside the lab tenant | Created a cloud-only admin user, assigned the Global Administrator role, and registered Microsoft Authenticator on that account |
-## Evidence
-![Security defaults enabled](screenshots/02-entra-security-defaults.png)
-![MFA registered](screenshots/05-entra-mfa-registered.png)
 
 ## What I learned
 
