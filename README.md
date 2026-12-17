@@ -2,7 +2,7 @@
 
 Hands-on identity and access management lab using a Microsoft Entra ID Free tenant, as the cloud follow-on to my Active Directory lab.
 
-**Status:** In progress
+**Status:** Complete (Entra ID Free scope)
 
 ## Lab environment
 | Component | Configuration |
@@ -20,7 +20,7 @@ Hands-on identity and access management lab using a Microsoft Entra ID Free tena
 - [ ] Assign an enterprise app to a group (not done: group-based app assignment needs a paid Entra license; see Limitations)
 - [x] Tested sign-in as a lab user
 - [x] Practised helpdesk tasks: password reset, new hire, role change, leaver
-- [ ] Reviewed the sign-in logs
+- [x] Reviewed the sign-in logs
 
 ## Troubleshooting log
 | Problem | Cause | Fix |
